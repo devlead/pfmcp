@@ -9,7 +9,7 @@
     <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.0.16" Condition="'$(TargetFramework)' != 'net11.0'" />
     <PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.1" Condition="'$(TargetFramework)' == 'net11.0'" />
     <PackageVersion Include="Microsoft.Extensions.Http" Version="10.0.16" Condition="'$(TargetFramework)' != 'net11.0'" />
-    <PackageVersion Include="Microsoft.Extensions.Http" Version="11.0.0" Condition="'$(TargetFramework)' == 'net11.0'" />
+    <PackageVersion Include="Microsoft.Extensions.Http" Version="11.0.1" Condition="'$(TargetFramework)' == 'net11.0'" />
     <PackageVersion Include="ModelContextProtocol" Version="2.4.1" />
     <PackageVersion Include="System.Formats.Cbor" Version="10.0.16" Condition="'$(TargetFramework)' != 'net11.0'" />
     <PackageVersion Include="System.Formats.Cbor" Version="11.0.1" Condition="'$(TargetFramework)' == 'net11.0'" />
